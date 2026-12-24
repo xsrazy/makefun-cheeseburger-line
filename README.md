@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/xsrazy/makefun-cheeseburger-line/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/xsrazy/makefun-cheeseburger-line/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 
-A classic McDonald's-style cheeseburger recipe in exactly one line of 160 characters: toasted soft plain bun, thin seared 45g beef patty with salt and pepper, molten American cheese draped over it, pickles, diced onion, ketchup and mustard. The program writes that line to `/output/entry.txt` as UTF-8, one line, no trailing newline.
+A classic McDonald's-style cheeseburger recipe in exactly one line of 160 characters: a toasted soft plain bun, a thin seared 45g beef patty with salt and pepper, molten American cheese draped over it, pickles, diced onion, ketchup and mustard. The program writes that line to `/output/entry.txt` as UTF-8, one line, with no trailing newline.
 
 ## Run it
 
